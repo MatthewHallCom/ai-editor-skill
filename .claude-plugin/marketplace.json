@@ -1,5 +1,8 @@
 {
-  "name": "ai-editor",
+  "name": "ai-editor-skill",
+  "owner": {
+    "name": "Matthew Hall"
+  },
   "metadata": {
     "description": "AI Editor — editorial reviewer for prose that infers style, inserts CriticMarkup suggestions, and detects AI-writing patterns",
     "version": "1.0.0"
@@ -7,6 +10,7 @@
   "plugins": [
     {
       "name": "ai-editor",
+      "version": "1.0.0",
       "description": "Editorial reviewer for prose documents — infers style, confirms with user, then inserts CriticMarkup suggestions inline. Includes AI-writing pattern detection.",
       "source": "./",
       "strict": false,
