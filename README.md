@@ -24,7 +24,7 @@ Protected zones (frontmatter, code blocks, tables, links, etc.) are never touche
 
 ```
 /plugin marketplace add MatthewHallCom/ai-editor-skill
-/plugin install ai-editor-skill@ai-editor
+/plugin install ai-editor@ai-editor
 ```
 
 This installs the skill globally — available in all projects.
