@@ -1,0 +1,14 @@
+{
+  "name": "ai-editor-skill",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install-skill": "mkdir -p ~/.claude/skills/ai-editor && cp .claude/skills/ai-editor/SKILL.md .claude/skills/ai-editor/validate-criticmarkup.mjs ~/.claude/skills/ai-editor/",
+    "uninstall-skill": "rm -rf ~/.claude/skills/ai-editor",
+    "build": "bun build validate-criticmarkup.mjs --outfile .claude/skills/ai-editor/validate-criticmarkup.mjs --target node --format esm"
+  },
+  "dependencies": {
+    "lang-criticmarkup": "^0.3.0"
+  }
+}

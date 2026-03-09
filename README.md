@@ -6,7 +6,7 @@ The AI-writing detection logic is based on the [Humanizer](https://github.com/bl
 
 ## How It Works
 
-1. **Read & Analyze** — You provide a file path. The skill reads the document and infers tone, voice, audience, and style patterns. It also scans for AI-writing tells.
+1. **Read & Analyze** — You provide a file path (or the skill detects your active file from the IDE). It reads the document and infers tone, voice, audience, and style patterns. It also scans for AI-writing tells.
 2. **Confirm Style** — It presents its style analysis and asks you to confirm or adjust before editing.
 3. **Select Edit Depth** — You choose from four levels:
    - **Light copyedit**: Grammar, spelling, punctuation. Only clear errors.
@@ -54,6 +54,8 @@ No dependencies, no build step.
 /ai-editor content/blog/my-post.md
 ```
 
+If you're using the VS Code or JetBrains extension, you can also just run `/ai-editor` with no argument — the skill will detect the file you have open and ask you to confirm before editing.
+
 Claude will read the file, confirm your style, ask what level of editing you want, then insert CriticMarkup suggestions inline. Open the file in an editor that supports CriticMarkup (like [Obsidian](https://obsidian.md/) with the CriticMarkup plugin) to review and accept/reject each suggestion.
 
 ## CriticMarkup Syntax
@@ -86,7 +88,7 @@ See the full reference list in the [SKILL.md](.claude/skills/ai-editor/SKILL.md)
 
 AI Editor is designed to work with [Obsidian](https://obsidian.md/) using two companion plugins:
 
-- **[Obsidian Claude Sidebar](https://github.com/derek-larson14/obsidian-claude-sidebar)** — run Claude Code directly from the Obsidian sidebar, so you can invoke `/ai-editor` without leaving your editor
+- **[Obsidian Claude Sidebar IDE](https://github.com/MatthewHallCom/obsidian-claude-sidebar-ide)** — run Claude Code directly from the Obsidian sidebar, so you can invoke `/ai-editor` without leaving your editor
 - **[Obsidian CriticMarkup](https://github.com/Fevol/obsidian-criticmarkup)** — renders CriticMarkup suggestions inline with accept/reject controls, so you can review edits visually
 
 Together, these give you a full editorial workflow: write in Obsidian, run the skill from the sidebar, and review suggestions inline — all without switching apps.
